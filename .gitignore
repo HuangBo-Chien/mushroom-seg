@@ -1,0 +1,13 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+data/
+checkpoints/
+outputs/
+runs/
+weights/
+*.pt
+香菇照片/
+香菇照片.zip
+*Zone.Identifier
